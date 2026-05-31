@@ -1,0 +1,7 @@
+hostname edge-router-01
+ip http server
+username admin password admin123
+snmp-server community public RO
+access-list 100 permit ip any any
+line vty 0 4
+ transport input ssh telnet
